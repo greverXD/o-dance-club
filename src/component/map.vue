@@ -6,7 +6,7 @@
 Где нас можно найти
 </h2>
 
-<div class="w-[80vw] overflow-hidden rounded-2xl shadow-xl">
+<div class="w-full max-w-[1100px] px-4 overflow-hidden rounded-2xl shadow-xl">
 
 <iframe
 class="w-full h-[500px] border-0"
