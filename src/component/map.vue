@@ -2,7 +2,7 @@
 
 <div class="flex flex-col items-center py-20 bg-gray-50">
 
-<h2 class="text-4xl text-[#690022] mb-10 font-semibold">
+<h2 class=" text-2xl md:text-4xl text-[#690022] mb-10 font-semibold">
 Где нас можно найти
 </h2>
 
